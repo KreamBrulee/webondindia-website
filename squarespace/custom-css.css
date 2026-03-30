@@ -1,0 +1,781 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --wb-burnt: #c2571a;
+  --wb-olive: #7a8c2e;
+  --wb-teal: #2a7d7b;
+  --wb-cream: #f8f5ee;
+  --wb-dark: #1a1a18;
+  --wb-mid: #4a4a42;
+  --wb-light: #e8e3d8;
+  --wb-white: #ffffff;
+}
+
+.wb-wrap,
+.wb-wrap * {
+  box-sizing: border-box;
+}
+
+.wb-wrap {
+  font-family: "DM Sans", sans-serif;
+  background: var(--wb-cream);
+  color: var(--wb-dark);
+  line-height: 1.6;
+}
+
+.wb-wrap section {
+  padding: 100px 48px;
+}
+
+.wb-nav {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background: rgba(248, 245, 238, 0.94);
+  border-bottom: 1px solid var(--wb-light);
+  padding: 14px 48px;
+  backdrop-filter: blur(8px);
+}
+
+.wb-logo {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wb-logo img {
+  width: 30px;
+}
+
+.wb-logo-text strong {
+  display: block;
+  font-family: "Playfair Display", serif;
+  color: var(--wb-burnt);
+  line-height: 1;
+}
+
+.wb-logo-text span {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 10px;
+  color: var(--wb-mid);
+}
+
+.wb-nav-links {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+}
+
+.wb-nav-links a {
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 12px;
+  color: var(--wb-mid);
+  font-weight: 600;
+}
+
+.wb-nav-links a.active,
+.wb-nav-links a:hover {
+  color: var(--wb-burnt);
+}
+
+.wb-cta {
+  text-decoration: none;
+  background: var(--wb-burnt);
+  color: var(--wb-white);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  padding: 10px 14px;
+}
+
+.wb-menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  width: 38px;
+  height: 38px;
+}
+
+.wb-menu-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: var(--wb-dark);
+  margin: 5px auto;
+}
+
+.wb-label {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--wb-burnt);
+}
+
+.wb-title {
+  margin: 12px 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(32px, 4vw, 58px);
+  line-height: 1.15;
+}
+
+.wb-title span {
+  color: var(--wb-teal);
+}
+
+.wb-sub {
+  color: var(--wb-mid);
+  max-width: 680px;
+}
+
+.wb-hero {
+  min-height: 86vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(194, 87, 26, 0.1), transparent 34%),
+    radial-gradient(circle at 80% 75%, rgba(42, 125, 123, 0.08), transparent 30%);
+}
+
+.wb-badge {
+  display: inline-block;
+  background: var(--wb-olive);
+  color: var(--wb-white);
+  padding: 6px 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.wb-actions {
+  margin-top: 24px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.wb-btn {
+  text-decoration: none;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.wb-btn.primary {
+  background: var(--wb-burnt);
+  color: var(--wb-white);
+}
+
+.wb-btn.outline {
+  border: 2px solid var(--wb-teal);
+  color: var(--wb-teal);
+}
+
+.wb-stats {
+  margin-top: 28px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.wb-stat {
+  border-left: 3px solid var(--wb-burnt);
+  padding-left: 10px;
+}
+
+.wb-stat strong {
+  display: block;
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+}
+
+.wb-stat span {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 11px;
+  color: var(--wb-mid);
+}
+
+.wb-card {
+  background: var(--wb-white);
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.wb-card img {
+  width: 80px;
+  margin: 0 auto;
+}
+
+.wb-card h3 {
+  text-align: center;
+  margin-top: 12px;
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  color: var(--wb-burnt);
+}
+
+.wb-card p {
+  text-align: center;
+}
+
+.wb-about {
+  background: var(--wb-dark);
+  color: var(--wb-white);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.wb-about .wb-label,
+.wb-contact .wb-label {
+  color: #e8a070;
+}
+
+.wb-about .wb-title span,
+.wb-contact .wb-title span {
+  color: #e8a070;
+}
+
+.wb-about .wb-sub,
+.wb-contact .wb-sub {
+  color: #b0ada4;
+}
+
+.wb-about-cards,
+.wb-about-points {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.wb-panel {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 16px;
+}
+
+.wb-panel h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.wb-panel p {
+  margin-top: 6px;
+  color: #b0ada4;
+  font-size: 14px;
+}
+
+.wb-products {
+  background: var(--wb-white);
+}
+
+.wb-center {
+  text-align: center;
+}
+
+.wb-center .wb-sub {
+  margin: 0 auto;
+}
+
+.wb-grid2 {
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.wb-vertical-dropdown {
+  border: 1px solid var(--wb-light);
+  background: var(--wb-white);
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.wb-vertical-dropdown.wb-v-water {
+  background: linear-gradient(140deg, #e8f7fa, #cdeff3);
+  border-left: 8px solid #2a7d7b;
+}
+
+.wb-vertical-dropdown.wb-v-paper {
+  background: linear-gradient(140deg, #f6f7e7, #e5ebc9);
+  border-left: 8px solid #7a8c2e;
+}
+
+.wb-vertical-dropdown.wb-v-pharma {
+  background: linear-gradient(140deg, #f7edff, #e9d9fb);
+  border-left: 8px solid #7b4bb7;
+}
+
+.wb-vertical-dropdown.wb-v-oilgas {
+  background: linear-gradient(140deg, #fff0e6, #f9dbc7);
+  border-left: 8px solid #c2571a;
+}
+
+.wb-vertical-dropdown.wb-v-coatings {
+  background: linear-gradient(140deg, #edf8ef, #d7ecd9);
+  border-left: 8px solid #3d8d50;
+}
+
+.wb-vertical-dropdown summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 68px 20px 18px;
+  position: relative;
+}
+
+.wb-vertical-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+
+.wb-vertical-dropdown summary::before,
+.wb-vertical-dropdown summary::after {
+  content: "";
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  width: 14px;
+  height: 2px;
+  background: var(--wb-dark);
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+
+.wb-vertical-dropdown summary::before {
+  transform: translateY(-4px) rotate(35deg);
+}
+
+.wb-vertical-dropdown summary::after {
+  transform: translateY(4px) rotate(-35deg);
+}
+
+.wb-vertical-dropdown[open] summary::before {
+  transform: translateY(-4px) rotate(-35deg);
+}
+
+.wb-vertical-dropdown[open] summary::after {
+  transform: translateY(4px) rotate(35deg);
+}
+
+.wb-dropdown-title {
+  font-family: "DM Sans", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  font-size: clamp(36px, 4.4vw, 50px);
+  line-height: 1.15;
+}
+
+.wb-dropdown-content {
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 0 18px 18px;
+}
+
+.wb-tags {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+  padding: 0;
+}
+
+.wb-tags li {
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 99px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.wb-other {
+  margin-top: 24px;
+}
+
+.wb-grid3 {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.wb-card-lite {
+  border: 1px solid var(--wb-light);
+  padding: 14px;
+}
+
+.wb-card-lite h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.wb-card-lite p {
+  margin-top: 6px;
+  color: var(--wb-mid);
+  font-size: 14px;
+}
+
+.wb-services {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 28px;
+}
+
+.wb-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.wb-service {
+  background: var(--wb-white);
+  border: 1px solid var(--wb-light);
+  border-bottom: 3px solid transparent;
+  padding: 16px;
+}
+
+.wb-service:hover {
+  border-bottom-color: var(--wb-burnt);
+}
+
+.wb-service.full {
+  grid-column: 1 / -1;
+  border-bottom-color: var(--wb-teal);
+}
+
+.wb-service h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.wb-service p {
+  margin-top: 6px;
+  color: var(--wb-mid);
+  font-size: 14px;
+}
+
+.wb-note {
+  margin-top: 18px;
+  background: var(--wb-white);
+  border-left: 4px solid var(--wb-burnt);
+  padding: 14px;
+  color: var(--wb-mid);
+}
+
+.wb-why {
+  text-align: center;
+  background: var(--wb-white);
+}
+
+.wb-why-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.wb-why-card {
+  border: 1px solid var(--wb-light);
+  padding: 16px;
+}
+
+.wb-why-card strong {
+  display: block;
+  font-family: "Playfair Display", serif;
+  font-size: 52px;
+  color: var(--wb-light);
+  line-height: 1;
+}
+
+.wb-why-card h4 {
+  margin-top: 6px;
+  font-size: 16px;
+}
+
+.wb-why-card p {
+  margin-top: 6px;
+  color: var(--wb-mid);
+  font-size: 14px;
+}
+
+.wb-contact {
+  background: linear-gradient(135deg, #1a1a18, #2a2a26);
+  color: var(--wb-white);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.wb-contact a {
+  color: #e8a070;
+}
+
+.wb-contact-box {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+}
+
+.wb-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.wb-group {
+  margin-top: 10px;
+}
+
+.wb-group label {
+  display: block;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #b0ada4;
+}
+
+.wb-group input,
+.wb-group select,
+.wb-group textarea {
+  width: 100%;
+  padding: 10px;
+  color: var(--wb-white);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.07);
+  font-family: "DM Sans", sans-serif;
+}
+
+.wb-group option {
+  color: #111;
+}
+
+.wb-submit {
+  margin-top: 12px;
+  width: 100%;
+  border: 0;
+  background: var(--wb-burnt);
+  color: var(--wb-white);
+  padding: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.wb-form-msg {
+  min-height: 20px;
+  margin-top: 8px;
+  color: #c4dca8;
+}
+
+.wb-footer {
+  background: #111110;
+  color: #999;
+  padding: 24px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.wb-footer-brand {
+  font-family: "Playfair Display", serif;
+  color: #e8a070;
+  font-size: 24px;
+}
+
+.wb-footer-links {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.wb-footer-links a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wb-footer-links a:hover {
+  color: #e8a070;
+}
+
+.wb-reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.wb-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 980px) {
+  .wb-wrap section,
+  .wb-nav,
+  .wb-footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .wb-hero,
+  .wb-about,
+  .wb-services,
+  .wb-contact {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 820px) {
+  .wb-menu-toggle {
+    display: block;
+  }
+
+  .wb-cta {
+    display: none;
+  }
+
+  .wb-nav {
+    flex-wrap: wrap;
+  }
+
+  .wb-nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 8px;
+    border-top: 1px solid var(--wb-light);
+    padding-top: 8px;
+  }
+
+  .wb-nav-links.open {
+    display: flex;
+  }
+
+  .wb-grid2,
+  .wb-grid3,
+  .wb-services-grid,
+  .wb-why-grid,
+  .wb-form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Squarespace hard overrides for vertical dropdown visuals */
+.wb-wrap .wb-grid2 {
+  grid-template-columns: 1fr !important;
+  gap: 16px !important;
+}
+
+.wb-wrap .wb-vertical-dropdown {
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+.wb-wrap .wb-vertical-dropdown summary {
+  list-style: none !important;
+  position: relative;
+  padding: 22px 74px 22px 22px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+}
+
+.wb-wrap .wb-vertical-dropdown summary::-webkit-details-marker {
+  display: none !important;
+}
+
+.wb-wrap .wb-vertical-dropdown summary::marker {
+  content: "";
+}
+
+.wb-wrap .wb-vertical-dropdown summary::before,
+.wb-wrap .wb-vertical-dropdown summary::after {
+  content: "";
+  position: absolute;
+  right: 26px;
+  top: 50%;
+  width: 15px;
+  height: 2px;
+  background: #1a1a18;
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+
+.wb-wrap .wb-vertical-dropdown summary::before {
+  transform: translateY(-4px) rotate(36deg);
+}
+
+.wb-wrap .wb-vertical-dropdown summary::after {
+  transform: translateY(4px) rotate(-36deg);
+}
+
+.wb-wrap .wb-vertical-dropdown[open] summary::before {
+  transform: translateY(-4px) rotate(-36deg);
+}
+
+.wb-wrap .wb-vertical-dropdown[open] summary::after {
+  transform: translateY(4px) rotate(36deg);
+}
+
+.wb-wrap .wb-dropdown-title {
+  font-family: "DM Sans", sans-serif !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em !important;
+  font-size: clamp(38px, 4.8vw, 56px) !important;
+  line-height: 1.1 !important;
+}
+
+.wb-wrap .wb-v-water,
+.wb-wrap .wb-vertical-dropdown:nth-of-type(5n + 1) {
+  background: linear-gradient(140deg, #e8f7fa, #cdeff3) !important;
+  border-left: 9px solid #2a7d7b !important;
+}
+
+.wb-wrap .wb-v-paper,
+.wb-wrap .wb-vertical-dropdown:nth-of-type(5n + 2) {
+  background: linear-gradient(140deg, #f6f7e7, #e5ebc9) !important;
+  border-left: 9px solid #7a8c2e !important;
+}
+
+.wb-wrap .wb-v-pharma,
+.wb-wrap .wb-vertical-dropdown:nth-of-type(5n + 3) {
+  background: linear-gradient(140deg, #f7edff, #e9d9fb) !important;
+  border-left: 9px solid #7b4bb7 !important;
+}
+
+.wb-wrap .wb-v-oilgas,
+.wb-wrap .wb-vertical-dropdown:nth-of-type(5n + 4) {
+  background: linear-gradient(140deg, #fff0e6, #f9dbc7) !important;
+  border-left: 9px solid #c2571a !important;
+}
+
+.wb-wrap .wb-v-coatings,
+.wb-wrap .wb-vertical-dropdown:nth-of-type(5n + 5) {
+  background: linear-gradient(140deg, #edf8ef, #d7ecd9) !important;
+  border-left: 9px solid #3d8d50 !important;
+}

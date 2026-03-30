@@ -1,0 +1,16 @@
+{
+  "name": "WeBond MultiChem",
+  "short_name": "WeBond",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F5EE",
+  "theme_color": "#C2571A",
+  "icons": [
+    {
+      "src": "assets/img/logo-mark.svg",
+      "sizes": "140x140",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" role="img" aria-labelledby="title desc">
+  <title id="title">WeBond MultiChem mark</title>
+  <desc id="desc">A hexagon and linked node logo mark for WeBond MultiChem.</desc>
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C2571A" />
+      <stop offset="100%" stop-color="#2A7D7B" />
+    </linearGradient>
+  </defs>
+  <rect width="140" height="140" rx="18" fill="#F8F5EE" />
+  <polygon points="70,18 110,41 110,87 70,110 30,87 30,41" fill="none" stroke="url(#g1)" stroke-width="8" />
+  <circle cx="70" cy="64" r="12" fill="#C2571A" />
+  <circle cx="52" cy="82" r="6" fill="#2A7D7B" />
+  <circle cx="88" cy="82" r="6" fill="#7A8C2E" />
+  <line x1="70" y1="64" x2="52" y2="82" stroke="#4A4A42" stroke-width="3" />
+  <line x1="70" y1="64" x2="88" y2="82" stroke="#4A4A42" stroke-width="3" />
+</svg>
